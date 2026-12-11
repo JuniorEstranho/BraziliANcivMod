@@ -21,7 +21,7 @@
 
     "tradeRequest": "Is this agreement fair by your standards?",
 
-    "outerColor": [34, 173, 255],
+    "outerColor": [71, 169, 252],
     "innerColor": [255, 255, 255],
     "favoredReligion": "Christianity",
     "uniqueName": "Sabinada",
@@ -253,8 +253,7 @@
     "uniqueName": "Refuge",
     "uniques": ["Comment [May enter in Foreign Land without open borders]",
       "Comment [Foreign cities located near cities border, receive a penalty in the cost of natural border growth]",
-      "Comment [Foreign cities located near cities border, receive a penalty in the growth population]",
-      "[-25]% enemy spy effectiveness [in all cities]"],
+      "Comment [Foreign cities located near cities border, receive a penalty in the growth population]"],
     "cities": ["Macaco","Andalaquituxe","Subupira","Dambrapanga","Osenga","Amaro","Zambi","Tabocas","Gongoro","Aca Inene","Acotirene","Aqualtene"],
     "spyNames": ["Dandara","Ganga","Zumba","Aqualtene","Zé","Chico","Zambi","Caboclo"]
   },
