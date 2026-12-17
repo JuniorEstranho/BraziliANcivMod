@@ -1,11 +1,11 @@
 [
   {
-    "name": "[Cabano] ability",
-    "uniques": ["[+25]% Strength <when fighting in [River] tiles>", "[+100]% Strength <when [Embarked]> <when defending>"]
+    "name": "[Zuavo Baiano] ability",
+    "uniques": ["[+20]% Strength <when fighting in [Friendly Land] tiles>"]
   },
   {
     "name": "[Martyr] ability",
-    "uniques": ["No movement cost to pillage"]
+    "uniques": ["No damage penalty for wounded units"]
   },
   {
     "name": "[Tamoio Warrior] ability",
@@ -30,10 +30,6 @@
     "uniques": ["[1] additional attacks per turn"],
     "prerequisites": ["Capoeira II"],
     "unitTypes": ["Sword"],
-  },
-  { //Only for New Holland
-    "name": "Nassau Privateer",
-    "uniques": ["May enter foreign tiles without open borders", "Earn [25]% of killed [Water] unit's [Strength] as [Gold]", "[-50]% Gold cost of upgrading"]
   },
   { //Only for The Arawak
     "name": "Canoes Fleet",
