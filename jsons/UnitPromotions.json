@@ -31,6 +31,10 @@
     "prerequisites": ["Capoeira II"],
     "unitTypes": ["Sword"],
   },
+  { //Only for Farroupilha Cavalry
+    "name": "Pampas Fighter",
+    "uniques": ["[+33]% Strength <when fighting in [Plains] tiles>"]
+  },
   { //Only for The Arawak
     "name": "Canoes Fleet",
     "uniques": ["[+1] Movement <when [Embarked]>", "Can move after attacking <when [Melee]> <when [Embarked]>", "May attack when embarked"]
