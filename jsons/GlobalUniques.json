@@ -11,8 +11,10 @@
 ],
   "unitUniques": [// Bahia unique
     "Can move immediately once bought <for [Bahia] Civilizations> <hidden from users>",
+    //Juliana unique
+    "May Paradrop to [{your} {Coastal} {City center}] tiles up to [15] tiles away <in [City center] tiles> <when [Water]> <hidden from users>",
+    //New Holland unique
+    "May enter foreign tiles without open borders <when [Water]> <for [New Holland] Civilizations> <hidden from users>",
     //Palmares unique
-    "May enter foreign tiles without open borders <for [Palmares] Civilizations> <hidden from users>",
-    //The Aruak unique
-    "Can see over obstacles <for [The Aruak] Civilizations> <hidden from users>"]
+    "May enter foreign tiles without open borders <when [Land]> <for [Palmares] Civilizations> <hidden from users>"]
 }
